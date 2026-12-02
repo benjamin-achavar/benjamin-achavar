@@ -15,7 +15,7 @@
 
 ## 👨‍💻 Sobre mí
 
-- 🚀 Desarrollo plataformas web modernas enfocadas en automatización, experiencia de usuario y soluciones reales para PYMEs en Chile (**Next.js**, **TypeScript**, **Firebase**, **OpenAI**).
+- 🚀 Desarrollo plataformas web SaaS modernas enfocadas en automatización, experiencia de usuario y soluciones reales para PYMEs en Chile (**Next.js**, **TypeScript**, **Supabase / PostgreSQL**, **OpenAI**, **WhatsApp Cloud API**).
 - 🎮 Diseño y programo videojuegos indie desde cero con motores propios en **Canvas 2D / Electron** y **Unity 2D**, incluyendo físicas, audio procedural y sistemas roguelite.
 - 📡 Construyo sistemas **IoT y móviles en Android (Java)** integrados con **ESP32**, **Firebase Realtime Database**, mapas y telemetría en tiempo real.
 - 📊 Modelo **Data Warehouses en SQL Server (T-SQL)** con flujos **ETL en Power Query** y tableros ejecutivos en **Power BI**.
@@ -42,6 +42,8 @@
 ![Unity](https://img.shields.io/badge/Unity_2D-100000?style=for-the-badge&logo=unity&logoColor=white)
 
 ### Cloud, Datos, IoT & Herramientas
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -55,7 +57,7 @@
 
 | Proyecto | Descripción | Stack Principal | Enlaces |
 | :--- | :--- | :--- | :--- |
-| 🏗️ [**ObraTrack**](https://github.com/benjamin-achavar/ObraTrack) | Plataforma web de gestión de obras, carta Gantt interactiva, control financiero, reportes por WhatsApp y cotizador IA para PYMEs constructoras en Chile. | `Next.js 14` · `TypeScript` · `Firebase` · `OpenAI` · `Tailwind` | [Repositorio](https://github.com/benjamin-achavar/ObraTrack) · [Demo en Vivo](https://obra-track-ruddy.vercel.app/) |
+| 🏗️ [**ObraTrack**](https://github.com/benjamin-achavar/ObraTrack) | SaaS Cloud-Native y PWA de gestión de obras, cotizador IA (ObraBot), radar de materiales en Chile, Carta Gantt, Estados de Pago PDF y canal WhatsApp. | `Next.js 15` · `TypeScript` · `Supabase` · `OpenAI` · `WhatsApp API` · `PWA` | [Documentación](https://github.com/benjamin-achavar/ObraTrack) · [App en Producción](https://obratrack-cl.vercel.app) |
 | ⚔️ [**Infernal Rise 2.0**](https://github.com/benjamin-achavar/infernal-rise-web) | Videojuego indie PC roguelite de acción y plataformas verticales hardcore con motor propio, audio procedural y soporte de mandos. | `Electron` · `JavaScript` · `Canvas 2D` · `Web Audio API` | [Repositorio](https://github.com/benjamin-achavar/infernal-rise-web) · [Jugar en itch.io](https://benja1005.itch.io/infernal-rise-roguelite) |
 | 💧 [**AquaSafe IoT**](https://github.com/benjamin-achavar/AquaSafe-INACAP) | Aplicación móvil Android para monitoreo en tiempo real de calidad del agua con sensores ESP32, mapas de dispositivos, gráficos y alertas. | `Java` · `Android SDK` · `Firebase RTDB` · `ESP32` · `Google Maps` | [Repositorio](https://github.com/benjamin-achavar/AquaSafe-INACAP) |
 | 📊 [**Data Warehouse SQL + Power BI**](https://github.com/benjamin-achavar/SQL-PowerBI-INACAP) | Mini Data Warehouse con esquema estrella en SQL Server (7 dimensiones y 3 tablas de hechos), ETL en Power Query y dashboard ejecutivo. | `SQL Server` · `T-SQL` · `Power Query` · `Power BI` | [Repositorio](https://github.com/benjamin-achavar/SQL-PowerBI-INACAP) |
