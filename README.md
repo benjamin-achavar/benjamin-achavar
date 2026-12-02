@@ -5,7 +5,7 @@
 **Estudiante de 4° año de Ingeniería en Informática — INACAP (Chile)**  
 *Desarrollador Full Stack · Aplicaciones Móviles & IoT · Videojuegos Indie · Data & BI*
 
-[![GitHub](https://img.shields.io/badge/GitHub-benjamin--achavar-181717?style=for-the-badge&logo=github)](https://github.com/benjamin-achavar) [![itch.io](https://img.shields.io/badge/itch.io-benja1005-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://benja1005.itch.io/) [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benja105.achavar@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-benjamin--achavar-181717?style=for-the-badge&logo=github)](https://github.com/benjamin-achavar) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benjam%C3%ADn-arriagada-achavar-352b192a6/) [![itch.io](https://img.shields.io/badge/itch.io-benja1005-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://benja1005.itch.io/) [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:benja105.achavar@gmail.com)
 
 </div>
 
@@ -50,4 +50,5 @@
 
 - **Correo:** [benja105.achavar@gmail.com](mailto:benja105.achavar@gmail.com)
 - **GitHub:** [github.com/benjamin-achavar](https://github.com/benjamin-achavar)
+- **LinkedIn:** [Benjamín Arriagada Achavar](https://www.linkedin.com/in/benjam%C3%ADn-arriagada-achavar-352b192a6/)
 - **itch.io:** [benja1005.itch.io](https://benja1005.itch.io/)
